@@ -12,7 +12,7 @@
 [![Docker](https://img.shields.io/badge/Docker-one%20command-2496ED?logo=docker&logoColor=white)](#-getting-started)
 [![Tests](https://img.shields.io/badge/tests-no%20key%20needed-34d399)](#-tests--evaluation)
 
-[**🚀 Live App**](YOUR_LIVE_URL) · [Demo Video](YOUR_VIDEO_URL) · [AI Setup Notes](./docs/AI_NOTES.md)
+[**🚀 Live App**](https://viral-docs-web.onrender.com) · [Live API](https://viral-docs-api.onrender.com/health) · [Demo Video](YOUR_VIDEO_URL) · [AI Setup Notes](./docs/AI_NOTES.md)
 
 </div>
 
@@ -38,6 +38,7 @@
 - [Product Walkthrough](#-product-walkthrough)
 - [Tech Stack](#-tech-stack)
 - [Project Structure](#-project-structure)
+- [Live Demo](#-live-demo)
 - [Getting Started](#-getting-started)
 - [Environment Variables](#-environment-variables)
 - [Database Schema](#-database-schema)
@@ -348,6 +349,17 @@ DocChat/
 ├── CLAUDE.md               # rules the AI assistant had to follow
 └── README.md
 ```
+
+---
+
+## 🌐 Live Demo
+
+| | Link |
+|---|---|
+| **Frontend** | [viral-docs-web.onrender.com](https://viral-docs-web.onrender.com) |
+| **Backend API** | [viral-docs-api.onrender.com](https://viral-docs-api.onrender.com/health) |
+
+> ⏳ Hosted on Render's free tier: after inactivity the backend sleeps, so the first request can take 30-60 seconds to wake up. That's expected, not a bug.
 
 ---
 
