@@ -12,15 +12,11 @@
 [![Docker](https://img.shields.io/badge/Docker-one%20command-2496ED?logo=docker&logoColor=white)](#-getting-started)
 [![Tests](https://img.shields.io/badge/tests-no%20key%20needed-34d399)](#-tests--evaluation)
 
-[**🚀 Live App**](https://viral-docs-web.onrender.com) · [Live API](https://viral-docs-api.onrender.com/health) · [Demo Video](YOUR_VIDEO_URL) · [AI Setup Notes](./docs/AI_NOTES.md)
+[**🚀 Live App**](https://viral-docs-web.onrender.com) · [Live API](https://viral-docs-api.onrender.com/health) · [AI Setup Notes](./docs/AI_NOTES.md)
 
 </div>
 
 <br/>
-
-<p align="center">
-  <img src="docs/screenshots/00-chat.png" width="850" alt="DocChat answering with a verified quote and evidence panel" />
-</p>
 
 ---
 
@@ -269,42 +265,62 @@ This reduces the risk a lot; it doesn't make it zero (see [risks](#-biggest-risk
 
 ## 🖼️ Product Walkthrough
 
-### 1️⃣ Sign up / Login
+### 1️⃣ Login & empty workspace
 
 <table>
 <tr>
 <td width="50%">
 
 **Email + password, or Google**
-<img src="docs/screenshots/01-auth.png" width="100%" alt="Login screen" />
+<img src="docs/screenshots/01-login.png" width="100%" alt="Login screen" />
 </td>
 <td width="50%">
 
-**Empty workspace — upload to start**
+**Empty workspace: upload to start**
 <img src="docs/screenshots/02-empty.png" width="100%" alt="Empty workspace" />
 </td>
 </tr>
 </table>
 
-### 2️⃣ Upload & library
+### 2️⃣ Upload
 
-<img src="docs/screenshots/03-library.png" width="850" alt="Document library with versions" />
-<p align="center"><em>Multi-file upload, version badges, and a replace-or-keep dialog when a similar file already exists.</em></p>
+<img src="docs/screenshots/03-uploaded.png" width="850" alt="Document uploaded and ready" />
+<p align="center"><em>After upload the file shows its version, page count and how many searchable passages it was cut into.</em></p>
 
-### 3️⃣ Ask & verify
+### 3️⃣ Ask and get a sourced answer
 
-<img src="docs/screenshots/04-answer.png" width="850" alt="Answer with a highlighted source quote" />
-<p align="center"><em>Click a citation chip to open the exact passage with the quote highlighted.</em></p>
+<img src="docs/screenshots/04-answer.png" width="850" alt="Answer with citation and verified quote" />
+<p align="center"><em>Every answer has a citation chip (document, version, page) and a "how this answer was found" bar.</em></p>
 
-### 4️⃣ Evidence panel
+### 4️⃣ How the answer was found
 
-<img src="docs/screenshots/05-evidence.png" width="850" alt="Evidence panel with charts" />
-<p align="center"><em>See what was retrieved, how well it matched, and which chunks were actually cited.</em></p>
+<img src="docs/screenshots/05-how-found.png" width="700" alt="Three step breakdown of the answer" />
+<p align="center"><em>Passages found, quotes proposed by the model, quotes verified against stored text.</em></p>
 
-### 5️⃣ Refusal (the important one)
+<img src="docs/screenshots/06-passages.png" width="700" alt="Passages searched, best first" />
+<p align="center"><em>All retrieved passages ranked, with meaning score and keyword match.</em></p>
 
-<img src="docs/screenshots/06-refusal.png" width="850" alt="Refusal when the answer is not in the documents" />
-<p align="center"><em>When the proof isn't in your files, DocChat refuses — on purpose.</em></p>
+### 5️⃣ Quote check: model vs your document
+
+<img src="docs/screenshots/07-quote-check.png" width="700" alt="Model quote compared with the original text, highlighted" />
+<p align="center"><em>The quote the model gave on the left, the exact place it was found (highlighted) on the right.</em></p>
+
+### 6️⃣ Evidence panel & library
+
+<table>
+<tr>
+<td width="50%">
+
+**Last question: verification at a glance**
+<img src="docs/screenshots/08-evidence-panel.png" width="100%" alt="Evidence panel with gauge and bars" />
+</td>
+<td width="50%">
+
+**Library: documents and passages**
+<img src="docs/screenshots/09-library-chart.png" width="100%" alt="Library donut chart" />
+</td>
+</tr>
+</table>
 
 ---
 
@@ -530,7 +546,7 @@ npm run eval        # runs the question set against the REAL model
 - Tests use an **in-memory Postgres (PGlite + pgvector)** with a **fake Gemini** and **fake Google**, so they run anywhere.
 - They cover: user isolation, version replacement, hard delete cascade, quote verification, refusal, injection fixtures, Google login (including the Google-only account bypass fix).
 - **Mutation checks:** I deliberately removed the `user_id` filter to confirm the isolation tests fail, and reverted the login fix to confirm that test fails too.
-- `npm run eval` uses fixture documents (tables, multi-version, hostile text) and a question set. Latest numbers: see [`backend/eval/results.md`](./backend/eval/results.md).
+- `npm run eval` uses fixture documents (tables, multi-version, hostile text) and a question set. It prints how many answers were correct.
 
 ---
 
