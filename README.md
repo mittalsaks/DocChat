@@ -272,37 +272,37 @@ This reduces the risk a lot; it doesn't make it zero (see [risks](#-biggest-risk
 <td width="50%">
 
 **Email + password, or Google**
-<img src="docs/screenshots/01-login.png" width="100%" alt="Login screen" />
+<img src="docs/screenshots/01-login.png.png" width="100%" alt="Login screen" />
 </td>
 <td width="50%">
 
 **Empty workspace: upload to start**
-<img src="docs/screenshots/02-empty.png" width="100%" alt="Empty workspace" />
+<img src="docs/screenshots/02-empty.png.png" width="100%" alt="Empty workspace" />
 </td>
 </tr>
 </table>
 
 ### 2️⃣ Upload
 
-<img src="docs/screenshots/03-uploaded.png" width="850" alt="Document uploaded and ready" />
+<img src="docs/screenshots/03-uploaded.png.png" width="850" alt="Document uploaded and ready" />
 <p align="center"><em>After upload the file shows its version, page count and how many searchable passages it was cut into.</em></p>
 
 ### 3️⃣ Ask and get a sourced answer
 
-<img src="docs/screenshots/04-answer.png" width="850" alt="Answer with citation and verified quote" />
+<img src="docs/screenshots/04-answer.png.png" width="850" alt="Answer with citation and verified quote" />
 <p align="center"><em>Every answer has a citation chip (document, version, page) and a "how this answer was found" bar.</em></p>
 
 ### 4️⃣ How the answer was found
 
-<img src="docs/screenshots/05-how-found.png" width="700" alt="Three step breakdown of the answer" />
+<img src="docs/screenshots/05-how-found.png.png" width="700" alt="Three step breakdown of the answer" />
 <p align="center"><em>Passages found, quotes proposed by the model, quotes verified against stored text.</em></p>
 
-<img src="docs/screenshots/06-passages.png" width="700" alt="Passages searched, best first" />
+<img src="docs/screenshots/06-passages.png.png" width="700" alt="Passages searched, best first" />
 <p align="center"><em>All retrieved passages ranked, with meaning score and keyword match.</em></p>
 
 ### 5️⃣ Quote check: model vs your document
 
-<img src="docs/screenshots/07-quote-check.png" width="700" alt="Model quote compared with the original text, highlighted" />
+<img src="docs/screenshots/07-quote-check.png.png" width="700" alt="Model quote compared with the original text, highlighted" />
 <p align="center"><em>The quote the model gave on the left, the exact place it was found (highlighted) on the right.</em></p>
 
 ### 6️⃣ Evidence panel & library
@@ -312,12 +312,12 @@ This reduces the risk a lot; it doesn't make it zero (see [risks](#-biggest-risk
 <td width="50%">
 
 **Last question: verification at a glance**
-<img src="docs/screenshots/08-evidence-panel.png" width="100%" alt="Evidence panel with gauge and bars" />
+<img src="docs/screenshots/08-evidence-panel.png.png" width="100%" alt="Evidence panel with gauge and bars" />
 </td>
 <td width="50%">
 
 **Library: documents and passages**
-<img src="docs/screenshots/09-library-chart.png" width="100%" alt="Library donut chart" />
+<img src="docs/screenshots/09-library-chart.png.png" width="100%" alt="Library donut chart" />
 </td>
 </tr>
 </table>
